@@ -1,0 +1,63 @@
+.app{
+    position:relative;
+    overflow:hidden;
+    min-height:100vh;
+}
+
+.doctorcontainer{
+    width:90%;
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+    padding:50px 0;
+}
+
+/* BLOBS */
+
+.blob{
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(90px);
+
+    opacity:0.4;
+
+    animation:float 8s infinite;
+}
+
+.blob1{
+    width:300px;
+    height:300px;
+
+    background:#ff4ecd;
+
+    top:-100px;
+    left:-100px;
+}
+
+.blob2{
+    width:250px;
+    height:250px;
+
+    background:#4cc9f0;
+
+    right:-100px;
+    bottom:200px;
+}
+
+.blob3{
+    width:200px;
+    height:200px;
+
+    background:#7209b7;
+
+    bottom:-50px;
+    left:40%;
+}

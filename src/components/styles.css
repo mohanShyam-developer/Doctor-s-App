@@ -1,0 +1,273 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Poppins,sans-serif;
+    background:linear-gradient(135deg,#001d3d,#003566,#0077b6);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px 0;
+
+    position:sticky;
+    top:0;
+
+    z-index:100;
+
+    backdrop-filter:blur(20px);
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:700;
+}
+
+.navlinks{
+    display:flex;
+    gap:30px;
+}
+
+.navlinks div{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.navlinks div:hover{
+    color:#c77dff;
+    transform:translateY(-3px);
+}
+
+/* HERO */
+
+.hero{
+    width:90%;
+    margin:auto;
+
+    min-height:90vh;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:50px;
+
+    flex-wrap:wrap;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    color:#ddd;
+    margin-bottom:30px;
+}
+
+.hero-content button{
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+
+    background:linear-gradient(135deg,#c77dff,#9d4edd);
+
+    color:white;
+    cursor:pointer;
+
+    font-size:1rem;
+
+    transition:0.4s;
+}
+
+.hero-content button:hover{
+    transform:translateY(-5px);
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:400px;
+
+    animation:float 4s ease-in-out infinite;
+}
+
+/* DOCTOR CARD */
+
+.doctorcard{
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:0.5s;
+
+    overflow:hidden;
+}
+
+.doctorcard:hover{
+    transform:translateY(-12px);
+}
+
+.doctor-image{
+    width:100px;
+    height:100px;
+
+    background:rgba(255,255,255,0.1);
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:auto;
+
+    margin-bottom:20px;
+}
+
+.doctor-image img{
+    width:70px;
+}
+
+.doctorcard h1{
+    margin-bottom:15px;
+
+    font-size:2rem;
+
+    line-height:1.2;
+
+    color:white;
+
+    word-break:break-word;
+}
+
+.specialization{
+    display:inline-block;
+
+    background:rgba(255,255,255,0.1);
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    margin-bottom:15px;
+}
+
+.doctorcard button{
+    margin-top:20px;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:linear-gradient(135deg,#c77dff,#9d4edd);
+
+    color:white;
+
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top:100px;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(20px);
+}
+
+.footer h1{
+    margin-bottom:15px;
+}
+
+.footer p{
+    margin-bottom:20px;
+}
+
+.footerlinks{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+
+    margin-bottom:20px;
+}
+
+/* ANIMATION */
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:2.7rem;
+    }
+
+    .hero-image img{
+        width:280px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+}
